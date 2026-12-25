@@ -10,11 +10,12 @@ body {
     justify-content: center;
     align-items: center;
     background: #ffffff;
+    overflow: hidden;
 }
 
 .card {
-    width: 900px;
-    height: 1020px;
+    width: min(900px, 100vw - 40px, (100vh - 40px) * 900 / 1020);
+    aspect-ratio: 900 / 1020;
     perspective: 1200px;
     cursor: pointer;
 }
